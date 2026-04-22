@@ -1,0 +1,7 @@
+.venv/
+lightning_logs/
+optuna_test/
+data/raw/
+data/chunks/
+pycache/
+.ipynb_checkpoints
